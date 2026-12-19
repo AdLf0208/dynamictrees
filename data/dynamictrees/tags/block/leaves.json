@@ -1,5 +1,25 @@
 {
   "values": [
-    "dynamictrees:oak_leaves"
+    "dynamictrees:oak_leaves",
+    "dynamictrees:birch_leaves",
+    "dynamictrees:acacia_leaves",
+    "dynamictrees:cherry_leaves",
+    "dynamictrees:spruce_leaves",
+    "dynamictrees:dark_oak_leaves",
+    "dynamictrees:jungle_leaves",
+    "dynamictrees:mangrove_leaves",
+    "dynamictrees:crimson_leaves",
+    "dynamictrees:warped_leaves",
+    "dynamictrees:azalea_leaves",
+    "dynamictrees:apple_oak_leaves",
+    "dynamictrees:cocoa_leaves",
+    "dynamictrees:swamp_oak_leaves",
+    "dynamictrees:tall_birch_leaves",
+    "dynamictrees:mega_spruce_leaves",
+    "dynamictrees:mega_jungle_leaves",
+    "dynamictrees:mega_crimson_leaves",
+    "dynamictrees:mega_warped_leaves",
+    "dynamictrees:oak_undergrowth_leaves",
+    "dynamictrees:jungle_undergrowth_leaves"
   ]
 }

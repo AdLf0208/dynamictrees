@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:brewing",
+  "input": {
+    "item": "dynamictrees:dendro_potion"
+  },
+  "reagent": {
+    "item": "minecraft:bone_block"
+  },
+  "output": {
+    "id": "dynamictrees:dendro_potion",
+    "components": {
+      "minecraft:custom_data": {
+        "dynamictrees:potion_index": 3
+      }
+    }
+  }
+}

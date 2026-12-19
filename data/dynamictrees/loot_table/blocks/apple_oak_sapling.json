@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dynamictrees:apple_oak_seed"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "dynamictrees:blocks/apple_oak_sapling"
+}
