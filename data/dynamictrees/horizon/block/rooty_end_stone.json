@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:end_stone",
+  "properties": {
+    "random_ticks": true
+  },
+  "item": false
+}

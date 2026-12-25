@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:soul_sand",
+  "properties": {
+    "random_ticks": true
+  },
+  "item": false
+}

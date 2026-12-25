@@ -1,0 +1,76 @@
+{
+  "variants": {
+    "radius=1": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=2": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=3": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=4": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=5": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=6": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=7": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=8": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=9": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=10": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=11": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=12": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=13": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=14": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=15": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=16": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=17": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=18": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=19": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=20": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=21": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=22": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=23": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    },
+    "radius=24": {
+      "model": "dynamictrees:block/mega_warped_branch"
+    }
+  }
+}

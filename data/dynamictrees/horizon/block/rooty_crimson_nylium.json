@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:crimson_nylium",
+  "properties": {
+    "random_ticks": true
+  },
+  "item": false
+}

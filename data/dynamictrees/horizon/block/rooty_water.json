@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:seagrass",
+  "properties": {
+    "random_ticks": true
+  },
+  "item": false
+}

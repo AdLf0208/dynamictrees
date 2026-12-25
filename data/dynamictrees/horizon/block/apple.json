@@ -1,0 +1,32 @@
+{
+  "template": "minecraft:nether_wart",
+  "properties": {
+    "hardness": 0.3,
+    "sounds": "minecraft:wheat",
+    "random_ticks": true,
+    "occludes": false
+  },
+  "default_state": {
+    "age": "0"
+  },
+  "shapes": {
+    "property": "age",
+    "values": {
+      "0": [[0.4375, 0.9375, 0.4375, 0.5625, 1.0, 0.5625]],
+      "1": [[0.40625, 0.8125, 0.40625, 0.59375, 1.0, 0.59375]],
+      "2": [[0.34375, 0.6875, 0.34375, 0.65625, 1.0, 0.65625]],
+      "3": [[0.34375, 0.625, 0.34375, 0.65625, 0.9375, 0.65625]]
+    }
+  },
+  "collision_shapes": {
+    "property": "age",
+    "values": {
+      "0": [],
+      "1": [],
+      "2": [],
+      "3": []
+    }
+  },
+  "item": false,
+  "block_item": "minecraft:apple"
+}

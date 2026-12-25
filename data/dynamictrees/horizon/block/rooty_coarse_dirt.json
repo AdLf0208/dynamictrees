@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:coarse_dirt",
+  "properties": {
+    "random_ticks": true
+  },
+  "item": false
+}

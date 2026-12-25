@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:grass_block",
+  "properties": {
+    "random_ticks": true
+  },
+  "item": false
+}

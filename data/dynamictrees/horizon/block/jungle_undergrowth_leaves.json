@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:jungle_leaves",
+  "properties": {
+    "hardness": 0.2
+  },
+  "item": false
+}

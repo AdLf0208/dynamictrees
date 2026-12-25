@@ -1,11 +1,49 @@
 id = "dynamictrees"
 name = "Dynamic Trees"
-version = "0.1.0"
-description = """Dynamic Trees for Horizon, slice 1: the oak. An oak acorn planted on soil
-grows through named stages over time — sprout, trunk, branches, canopy — into a tree whose
-trunk, branches and leaves are placed progressively and whose growth resumes after a
-relaunch. Every other species, the tree-pack API, the dendro pouch and the cell-kit solver are
-out of this slice."""
+version = "0.1.40"
+description = """Dynamic Trees for Horizon: the oak, the birch, the acacia, the cherry, the spruce, the
+dark oak, the jungle, the mangrove, the crimson, the warped, the azalea, the apple oak, the
+cocoa, the swamp oak, the tall birch, the mega spruce, the mega jungle, the mega crimson and
+the mega warped.
+A seed planted on soil grows through named stages over time — sprout, trunk, branches, canopy
+— into a tree whose trunk, branches and leaves are placed progressively and whose growth
+resumes after a relaunch. A sprouted sapling roots its soil into the matching rooty block,
+and the jar's rooty soils are carried. Four seeds of a species with a mega variant craft the
+mega species' seed (the jar's `dynamictrees:mega_seed` recipe). The undergrowth species are a
+`dynamictrees:undergrowth` feature type that places a tiny tree on soil, and the dark oak's
+huge mushroom undergrowth is a `dynamictrees:huge_mushroom_undergrowth` feature type that
+places one huge mushroom on soil. A dirt bucket, crafted from dirt over a bucket, converts a
+seed into its species' primitive sapling and back (the jar's `dynamictrees:seed_conversion`
+recipe), and empties onto the ground. The Woodland Staff copies a tree's species, seed and
+progress and pastes them on soil, and `/dynamictrees createstaff <species>` makes one. The
+dendro potions are brewed at a brewing stand from a thick potion and charcoal into the
+biochar base, and from the base into the depletion (empties the rooty soil's fertility),
+mega (makes a tree its mega species) and burgeoning (fills the soil and forces growth)
+agents, used on a tree's trunk. The rooty soil's fertility - the jar's `SoilBlock` value,
+0 to 15 - lives in the tree record: a growth draws from it at the jar's soil-longevity
+rate, and a dry soil grows nothing. A tree whose trunk base is chopped is pruned from the
+record, and its rooty soil returns to the primitive block it covers (the jar's
+`SoilBlockDecayer`); a rooty soil with no tree on it decays from its own random tick, and
+rooty water is carried as the pin's water cross. A chopped tree becomes a
+`dynamictrees:falling_tree` entity that carries its blocks' drops, crushes the living under
+it with the jar's own `dynamictrees:falling_tree` damage type, and spawns the drops when it
+lands, playing the jar's own start and landing sounds (the nether fungus species their own)
+and its splash when it comes down in water. The
+apple oak's fruit is a `dynamictrees:apple` block on its branch: it hangs at every branch
+tip whose coordinate hash passes the jar's gate (up to the jar's quantity), grows 0-3 on its
+own random tick with the jar's growth chance and a ripe one drops an apple, the jar's
+`FruitBlock`; the harvest agent re-places a harvested fruit and ripens a young one. An axe
+strips a branch into its species' stripped branch and wears by one. A broken leaves block
+drops its species' seed at the jar's seed-entry chances (its fortune table chance and its
+seasonal chance condition), and a fruiting species or the cocoa drops none. A grown tree also
+drops its seed on the ground by itself on a natural pulse at the jar's voluntary chance, and
+`/dynamictrees info` names the next passing and refusing pulse. The leaves keep their hydro
+from the canopy's branches through the species' own cell kit, and a leaves cell with no branch
+within that kit's reach turns to air (the jar's `DynamicLeavesBlock`). A branch carries its
+radius as a block state (the jar's `BranchBlock.RADIUS`): the trunk tapers from a thick base to
+a twig, an arm leaves it at the secondary thickness, and the leaves' kit answers only from the
+primary thickness, so a thick branch hydrates nothing.
+The tree-pack API, the dendro pouch and the cell-kit solver are out of this slice."""
 authors = ["Ferreusveritas", "AdLf0208"]
 # A native mod: Rust in src/, compiled by the launcher against the game build [native] pins,
 # beside data/ and assets/. The id is the resource namespace and the only identity: Cargo's
@@ -19,6 +57,6 @@ side = "both"
 capabilities = ["registries"]
 
 [native]
-game = "26.3"
-horizon = "0b14f8acfd97fa2c750e42795249dcc981178ca4"
-mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
+game = "26.4.1"
+horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"

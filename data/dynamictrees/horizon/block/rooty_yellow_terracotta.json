@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:yellow_terracotta",
+  "properties": {
+    "random_ticks": true
+  },
+  "item": false
+}

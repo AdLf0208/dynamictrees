@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:mud",
+  "properties": {
+    "random_ticks": true
+  },
+  "item": false
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:apple",
+          "condition": {
+            "type": "minecraft:block_state_property",
+            "block": "dynamictrees:apple",
+            "properties": {
+              "age": "3"
+            }
+          },
+          "functions": [
+            {
+              "function": "minecraft:explosion_decay"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "dynamictrees:blocks/apple"
+}

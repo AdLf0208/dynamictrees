@@ -1,5 +1,23 @@
 {
   "values": [
-    "dynamictrees:oak_seed"
+    "dynamictrees:oak_seed",
+    "dynamictrees:birch_seed",
+    "dynamictrees:acacia_seed",
+    "dynamictrees:cherry_seed",
+    "dynamictrees:spruce_seed",
+    "dynamictrees:dark_oak_seed",
+    "dynamictrees:jungle_seed",
+    "dynamictrees:mangrove_seed",
+    "dynamictrees:crimson_seed",
+    "dynamictrees:warped_seed",
+    "dynamictrees:azalea_seed",
+    "dynamictrees:apple_oak_seed",
+    "dynamictrees:cocoa_seed",
+    "dynamictrees:swamp_oak_seed",
+    "dynamictrees:tall_birch_seed",
+    "dynamictrees:mega_spruce_seed",
+    "dynamictrees:mega_jungle_seed",
+    "dynamictrees:mega_crimson_seed",
+    "dynamictrees:mega_warped_seed"
   ]
 }

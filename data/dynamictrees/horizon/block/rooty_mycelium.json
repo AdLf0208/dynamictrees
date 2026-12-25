@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:mycelium",
+  "properties": {
+    "random_ticks": true
+  },
+  "item": false
+}

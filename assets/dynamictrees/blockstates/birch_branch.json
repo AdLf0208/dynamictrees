@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "radius=1": {
+      "model": "dynamictrees:block/birch_branch"
+    },
+    "radius=2": {
+      "model": "dynamictrees:block/birch_branch"
+    },
+    "radius=3": {
+      "model": "dynamictrees:block/birch_branch"
+    },
+    "radius=4": {
+      "model": "dynamictrees:block/birch_branch"
+    },
+    "radius=5": {
+      "model": "dynamictrees:block/birch_branch"
+    },
+    "radius=6": {
+      "model": "dynamictrees:block/birch_branch"
+    },
+    "radius=7": {
+      "model": "dynamictrees:block/birch_branch"
+    },
+    "radius=8": {
+      "model": "dynamictrees:block/birch_branch"
+    }
+  }
+}

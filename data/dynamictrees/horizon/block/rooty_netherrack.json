@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:netherrack",
+  "properties": {
+    "random_ticks": true
+  },
+  "item": false
+}

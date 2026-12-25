@@ -1,0 +1,7 @@
+{
+  "template": "minecraft:stone",
+  "properties": {
+    "random_ticks": true
+  },
+  "item": false
+}
